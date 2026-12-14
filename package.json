@@ -1,0 +1,32 @@
+{
+  "name": "github-redmine-telegram-sync",
+  "version": "1.0.0",
+  "description": "Automated developer contribution profiling and daily progress reporting system integrating GitHub Webhooks/Actions, Redmine REST API, and Telegram Bot API.",
+  "main": "index.js",
+  
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json",
+    "test": "node --import tsx --test --experimental-test-isolation=none tests/*.test.ts",
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Afqufai/github-redmine-telegram-sync.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Afqufai/github-redmine-telegram-sync/issues"
+  },
+  "homepage": "https://github.com/Afqufai/github-redmine-telegram-sync#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "grammy": "^1.48.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
